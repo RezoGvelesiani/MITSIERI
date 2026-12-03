@@ -1,0 +1,177 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="მიწიერი — იმერული ქვევრი და ხელნაკეთი თიხის ნაწარმი. ნებისმიერი ზომის ქვევრი შეკვეთით, კერძო და პროფესიონალური მარნებისთვის.">
+<meta property="og:title" content="მიწიერი · იმერული ქვევრი და თიხა">
+<meta property="og:description" content="იმერული ქვევრი და თიხის ნაწარმი · Imeretian qvevri and clayware">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://rezogvelesiani.github.io/MITSIERI/assets/hero.jpg">
+<meta name="theme-color" content="#201a15">
+<title>მიწიერი · იმერული ქვევრი და თიხა</title>
+<link rel="icon" href="assets/logo.svg" type="image/svg+xml">
+<link rel="preload" as="image" href="assets/hero.jpg">
+<link rel="stylesheet" href="style.css">
+<script src="catalog.js" defer></script>
+<script src="site.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main" data-en="Skip to content">შინაარსზე გადასვლა</a>
+<header class="header">
+  <a class="brand" href="#home">
+    <img src="assets/logo.svg" alt="" width="43" height="43">
+    <span><strong data-en="MITSIERI">მიწიერი</strong><small data-en="IMERETIAN QVEVRI &amp; CLAY">იმერული ქვევრი და თიხა</small></span>
+  </a>
+  <nav class="nav" aria-label="მენიუ" data-en-aria="Main navigation" id="navigation">
+    <a href="#collection" data-en="Collection">კოლექცია</a>
+    <a href="#cellars" data-en="For cellars">მარნებისთვის</a>
+    <a href="#story" data-en="Craft &amp; history">ხელობა და ისტორია</a>
+    <a href="#visit" data-en="Imereti">იმერეთი</a>
+  </nav>
+  <div class="header-actions">
+    <a id="language" class="language" href="?lang=en" hreflang="en" lang="en" aria-label="English">EN</a>
+    <a class="button button--small top-order" href="#request" data-en="Request a quote">შეთავაზების მიღება</a>
+    <button class="menu-toggle" type="button" aria-controls="navigation" aria-expanded="false" data-en="Menu">მენიუ</button>
+  </div>
+</header>
+<main id="main">
+  <section class="hero" id="home" aria-labelledby="hero-title">
+    <div class="hero-inner wrap">
+      <p class="kicker hero-kicker" data-en="IMERETI, GEORGIA">იმერეთი, საქართველო</p>
+      <h1 id="hero-title"><span data-en="From Imeretian clay">იმერული თიხიდან</span><br><em data-en="to your cellar.">თქვენს მარანში.</em></h1>
+      <p data-en="Hand-shaped qvevri and clayware. Vessels made to order for family cellars and wineries.">ხელნაკეთი ქვევრი და თიხის ნაწარმი. ნებისმიერი ზომის ქვევრი შეკვეთით, საოჯახო და პროფესიული მარნებისთვის.</p>
+      <div class="hero-actions">
+        <a class="button" href="#collection" data-en="Explore the collection">ნახე კოლექცია</a>
+        <a class="button button--outline" href="#request" data-en="Plan a cellar order">დაგეგმე შეკვეთა</a>
+      </div>
+    </div>
+    <span class="hero-note" data-en="Illustrative workshop scene">სახელოსნოს ილუსტრაცია</span>
+  </section>
+  <div class="strip">
+    <div class="wrap strip-inner">
+      <div><strong data-en="Imeretian craft">იმერული ხელობა</strong><span data-en="Hand-shaped earthenware">ხელით ფორმირებული თიხა</span></div>
+      <div><strong data-en="Made to your dimensions">ნებისმიერი ზომა შეკვეთით</strong><span data-en="Choose capacity, shape and mouth size">ტევადობა, ფორმა და ყელის ზომა</span></div>
+      <div><strong data-en="Private and professional cellars">საოჯახო და პროფესიული მარნები</strong><span data-en="One vessel or a multi-vessel project">ერთი ქვევრი ან მარნის სრული შეკვეთა</span></div>
+    </div>
+  </div>
+  <section class="wrap section" id="collection">
+    <div class="section-heading">
+      <div><p class="kicker" data-en="THE COLLECTION">კოლექცია</p><h2 data-en="Qvevri &amp; clayware">ქვევრი და თიხა</h2></div>
+      <p data-en="Explore shapes and uses. Choose a reference or tell us the exact dimensions your space needs.">დაათვალიერე ფორმები და დანიშნულება. შეარჩიე ნიმუში ან მოგვწერე შენი სივრცისთვის საჭირო ზომები.</p>
+    </div>
+    <div class="catalog-controls">
+      <div class="filters" role="group" aria-label="კოლექციის ფილტრები" data-en-aria="Collection filters">
+        <button type="button" data-filter="all" aria-pressed="true" data-en="All">ყველა</button>
+        <button type="button" data-filter="qvevri" aria-pressed="false" data-en="Qvevri">ქვევრები</button>
+        <button type="button" data-filter="clay" aria-pressed="false" data-en="Clayware">თიხის ნაწარმი</button>
+        <button type="button" data-filter="custom" aria-pressed="false" data-en="Custom">ინდივიდუალური</button>
+      </div>
+      <label class="search"><span data-en="Search">ძებნა</span><input id="search" type="search" placeholder="მოდელი, ფორმა…" data-en-placeholder="Model, shape…"></label>
+    </div>
+    <div id="products" class="products"></div>
+    <noscript><p>კატალოგის ფილტრებისა და შეკვეთის ფორმისთვის საჭიროა JavaScript. Enable JavaScript to browse the catalogue and prepare a request.</p></noscript>
+    <aside class="compare-panel" id="comparison" hidden>
+      <h3 data-en="Side-by-side comparison">ქვევრების შედარება</h3>
+      <p data-en="Compare the vessel profiles. Drawings are schematic.">შეადარე ქვევრების ფორმები. ნახაზები სქემატურია.</p>
+      <div id="compare-body" class="compare-body"></div>
+    </aside>
+  </section>
+  <section class="cellars" id="cellars">
+    <div class="wrap section cellars-grid">
+      <div>
+        <p class="kicker" data-en="FOR CELLARS">მარნებისთვის</p>
+        <h2 data-en="Start with the space.">დაიწყე მარნის სივრცით.</h2>
+        <p data-en="Choose your vessel mix and request one proposal. Tell us your available space, destination and desired timeframe so we can work through the details together.">შეარჩიე რამდენიმე მოდელი და მოამზადე ერთი მოთხოვნა. მარნის სივრცე, მიწოდების ადგილი და სასურველი ვადა შეკვეთის დეტალების შეთანხმებაში დაგვეხმარება.</p>
+        <ol class="process">
+          <li data-en="Choose the number of vessels and capacity.">მიუთითე ტევადობა და ქვევრების რაოდენობა.</li>
+          <li data-en="Add access dimensions, delivery location and timing.">დაამატე გასასვლელის ზომები, მიწოდების ადგილი და ვადა.</li>
+          <li data-en="Agree the vessel specifications and delivery plan before production.">დაამტკიცე ზომები და მიწოდების გეგმა წარმოების დაწყებამდე.</li>
+        </ol>
+        <div class="hero-actions"><a class="button" href="#request" data-en="Prepare an inquiry">მოამზადე მოთხოვნა</a><a class="text-link" href="catalogue.pdf" data-en="Download catalogue (PDF)">კატალოგის ჩამოტვირთვა (PDF)</a></div>
+      </div>
+      <figure class="cellars-photo"><img src="assets/workshop.jpg" alt="ქვევრები სახელოსნოში" data-en-alt="Qvevri vessels in a pottery workshop" loading="lazy" width="720" height="680"><figcaption data-en="Qvevri workshop · original photograph">ქვევრები სახელოსნოში · რეალური ფოტო</figcaption></figure>
+    </div>
+  </section>
+  <section class="wrap section" id="story">
+    <div class="story-grid">
+      <figure class="story-photo"><img src="assets/story.jpg" alt="ხელოსანი თიხის ქვევრის ყელს აყალიბებს" data-en-alt="Illustration of a potter shaping the mouth of a qvevri" loading="lazy" width="680" height="570"><figcaption data-en="Illustration of the craft">ხელობის ილუსტრაცია</figcaption></figure>
+      <div><p class="kicker" data-en="CRAFT &amp; HISTORY">ხელობა და ისტორია</p><h2 data-en="The shape begins in clay.">ფორმა თიხიდან იწყება.</h2>
+        <p data-en="In western Georgia, a qvevri is also known as a churi. Its rounded body narrows toward the base. The traditional vessel is set into the ground in a cellar or an outdoor marani.">დასავლეთ საქართველოში ქვევრს ჭურსაც უწოდებენ. მისი მომრგვალებული მუცელი ქვედა ნაწილისკენ ვიწროვდება. ტრადიციულად ჭურს მიწაში ათავსებენ, დახურულ ან ღია მარანში.</p>
+        <p data-en="In 2013, UNESCO inscribed Georgia’s traditional qvevri winemaking method on its Representative List of the Intangible Cultural Heritage of Humanity.">2013 წელს UNESCO-მ ქვევრში ღვინის დაყენების ტრადიციული ქართული მეთოდი კაცობრიობის არამატერიალური კულტურული მემკვიდრეობის სიაში შეიტანა.</p>
+        <p class="sources"><a href="https://ich.unesco.org/en/RL/ancient-georgian-traditional-qvevri-wine-making-method-00870" data-en="UNESCO record">UNESCO-ს ჩანაწერი</a> <a href="https://www.wine.gov.ge/En/KvevriWine/Details/2" data-en="National Wine Agency">ღვინის ეროვნული სააგენტო</a></p>
+      </div>
+    </div>
+    <ol class="craft-steps" aria-label="დამზადების ეტაპები" data-en-aria="Making stages">
+      <li><span aria-hidden="true">◌</span><strong data-en="Clay preparation">თიხის მომზადება</strong><p data-en="The clay is prepared as a workable body for shaping.">თიხას ფორმირებისთვის ამზადებენ.</p></li>
+      <li><span aria-hidden="true">◎</span><strong data-en="Hand shaping">ხელით ფორმირება</strong><p data-en="The vessel rises in layers, from the base to the mouth.">ქვევრი ფენა-ფენა იზრდება, ძირიდან ყელამდე.</p></li>
+      <li><span aria-hidden="true">☼</span><strong data-en="Drying &amp; firing">გაშრობა და გამოწვა</strong><p data-en="The shaped clay dries before the vessel goes into the kiln.">ფორმირებულ თიხას ღუმელში მოთავსებამდე აშრობენ.</p></li>
+      <li><span aria-hidden="true">◇</span><strong data-en="Finishing">დასრულება</strong><p data-en="The finish is agreed according to the vessel’s intended use.">დამუშავების სახეს ნივთის დანიშნულების მიხედვით ვათანხმებთ.</p></li>
+    </ol>
+    <div class="gallery" aria-label="სახელოსნოს ფოტოები" data-en-aria="Workshop photographs">
+      <figure><a href="assets/kiln.jpg"><img src="assets/kiln.jpg" alt="ღუმელი თიხის ჭურჭლით" data-en-alt="Kiln with clay vessels" loading="lazy" width="350" height="260"></a><figcaption data-en="Kiln">ღუმელი</figcaption></figure>
+      <figure><a href="assets/lining.jpg"><img src="assets/lining.jpg" alt="ქვევრები სახელოსნოში" data-en-alt="Qvevri vessels in the workshop" loading="lazy" width="350" height="260"></a><figcaption data-en="Workshop">სახელოსნო</figcaption></figure>
+      <figure><a href="assets/field.jpg"><img src="assets/field.jpg" alt="ქვევრები ეზოში" data-en-alt="Qvevri vessels outdoors" loading="lazy" width="350" height="260"></a><figcaption data-en="Outdoor storage">ქვევრები ეზოში</figcaption></figure>
+      <figure><a href="assets/clay-pair.jpg"><img src="assets/clay-pair.jpg" alt="ორი წაწვეტებული ქვევრი" data-en-alt="Two qvevri with tapered bases" loading="lazy" width="350" height="260"></a><figcaption data-en="Vessel profile">ქვევრის ფორმა</figcaption></figure>
+    </div>
+  </section>
+  <section class="visit" id="visit">
+    <div class="wrap visit-content">
+      <p class="kicker" data-en="IMERETI">იმერეთი</p><h2 data-en="Discover the land of the churi.">აღმოაჩინე ჭურის მხარე.</h2>
+      <p data-en="Discover Imereti’s towns, villages and cultural sites on Georgia’s official travel guide. For a workshop visit, add your dates to the inquiry.">გაიცანი იმერეთის ქალაქები, სოფლები და კულტურული ადგილები საქართველოს ოფიციალურ სამოგზაურო გზამკვლევში. სახელოსნოში ვიზიტის შესათანხმებლად მოთხოვნაში სასურველი თარიღები მიუთითე.</p>
+      <a class="button button--outline" href="https://georgia.travel/regions/imereti" data-en="Explore Imereti">იმერეთის გზამკვლევი</a>
+    </div>
+    <span class="hero-note" data-en="Illustrative landscape">პეიზაჟის ილუსტრაცია</span>
+  </section>
+  <section class="wrap section request-grid" id="request">
+    <div class="request-intro">
+      <p class="kicker" data-en="CUSTOM ORDERS">ინდივიდუალური შეკვეთა</p>
+      <h2 data-en="Tell us what you’re planning.">მოგვიყევი შენს გეგმაზე.</h2>
+      <p data-en="Prepare a request for a single vessel, clayware or a whole cellar. Add items from the catalogue or specify a custom size here.">მოამზადე მოთხოვნა ერთ ნივთზე ან მარნის სრულ შეკვეთაზე. დაამატე მოდელები კატალოგიდან ან მიუთითე ინდივიდუალური ზომა.</p>
+      <div class="request-summary"><h3 data-en="Selected items">შერჩეული ნივთები</h3><div id="selected-items"></div></div>
+    </div>
+    <form id="quote-form" class="quote-form">
+      <div class="form-row">
+        <label><span data-en="Name / winery">სახელი / მარანი</span><input name="name" autocomplete="name" required maxlength="120"></label>
+        <label><span data-en="Email">ელფოსტა</span><input name="email" type="email" autocomplete="email" required maxlength="160"></label>
+      </div>
+      <div class="form-row">
+        <label><span data-en="City and country">ქალაქი და ქვეყანა</span><input name="destination" autocomplete="off" maxlength="140"></label>
+        <label><span data-en="Desired delivery date">მიწოდების სასურველი თარიღი</span><input name="date" type="date"></label>
+      </div>
+      <details class="custom-measures"><summary data-en="Add custom dimensions">დაამატე ინდივიდუალური ზომები</summary>
+        <div class="form-row">
+          <label><span data-en="Capacity (L)">ტევადობა (ლ)</span><input name="capacity" type="number" min="0.1" step="any" inputmode="decimal"></label>
+          <label><span data-en="Height (cm)">სიმაღლე (სმ)</span><input name="height" type="number" min="0.1" step="any" inputmode="decimal"></label>
+          <label><span data-en="Maximum diameter (cm)">მაქსიმალური დიამეტრი (სმ)</span><input name="diameter" type="number" min="0.1" step="any" inputmode="decimal"></label>
+          <label><span data-en="Mouth diameter (cm)">ყელის დიამეტრი (სმ)</span><input name="mouth" type="number" min="0.1" step="any" inputmode="decimal"></label>
+        </div>
+      </details>
+      <label><span data-en="Dimensions and other details">ზომები და სხვა დეტალები</span><textarea name="notes" rows="5" maxlength="1800" placeholder="მაგ. 2 ქვევრი, 750 ლ თითო, ყელი 45 სმ…" data-en-placeholder="e.g. 2 qvevri, 750 L each, 45 cm mouth…"></textarea></label>
+      <p class="form-note" data-en="The form prepares a draft you can copy or save.">ფორმა ამზადებს მოთხოვნას, რომლის კოპირება ან ჩამოტვირთვა შეგიძლია.</p>
+      <button class="button" type="submit" data-en="Prepare request">მოთხოვნის მომზადება</button>
+      <div class="quote-output" id="quote-output" hidden>
+        <label><span data-en="Request draft">მოთხოვნის ტექსტი</span><textarea id="request-text" rows="8" readonly></textarea></label>
+        <div class="hero-actions">
+          <button class="button button--plain" id="copy-request" type="button" data-en="Copy request">დააკოპირე</button>
+          <button class="button button--plain" id="download-request" type="button" data-en="Download request">ჩამოტვირთე</button>
+          <a class="button button--plain" id="email-request" data-en="Open in email">გახსენი ელფოსტაში</a>
+        </div>
+      </div>
+    </form>
+  </section>
+</main>
+<footer class="footer">
+  <div class="wrap footer-inner">
+    <a class="brand" href="#home"><img src="assets/logo.svg" alt="" width="47" height="47"><span><strong data-en="MITSIERI">მიწიერი</strong><small data-en="IMERETIAN QVEVRI &amp; CLAY">იმერული ქვევრი და თიხა</small></span></a>
+    <p data-en="Imereti, Georgia">იმერეთი, საქართველო</p>
+    <a href="catalogue.pdf" data-en="Download catalogue (PDF)">კატალოგი (PDF)</a>
+  </div>
+</footer>
+<dialog id="product-dialog" aria-labelledby="product-title">
+  <form method="dialog"><button class="close" aria-label="დახურვა" data-en-aria="Close" type="submit">×</button></form>
+  <article id="product-detail"></article>
+</dialog>
+<p id="announcement" class="announcement" aria-live="polite" hidden></p>
+</body>
+</html>
