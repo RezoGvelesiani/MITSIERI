@@ -1,0 +1,263 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="robots" content="noindex"><style>html,body{margin:0}img{max-width:100%}[hidden]{display:none!important}</style>
+<title>MITSIERI Qvevri</title>
+<meta name="claude:viewport-fit-sides" content="cover">
+<meta name="description" content="Imeretian qvevri made to measure for European wineries. Measured, tested, documented and delivered to your cellar.">
+<link href="https://fonts.googleapis.com/css2?family=Noto+Serif+Georgian:wght@400;600&family=Noto+Sans+Georgian:wght@400;600&family=Source+Serif+4:opsz,wght@8..60,400;8..60,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script src="logo.js"></script>
+<script src="data.js"></script>
+<style>
+/* VOICE occasion, calm and exact: a craft workshop selling to professionals
+   IDEA the cellar floor: everything sits on the ground line from the logo, vessels buried to the shoulder
+   PICTURE the real workshop photo full-bleed; below it, the standard capacities drawn to true relative volume on one ground line
+   COLOUR brand: paper #f4ede3, earth #201a15, clay #b4432a, sand #e8dccb
+   TYPE Source Serif 4 600 + Noto Serif Georgian for display, Inter + Noto Sans Georgian for text
+   LAYOUT laptop: photo hero with title bottom-left, nav on top; phone: same order stacked, picture inside first screen */
+:root{color-scheme:light dark;--bg:light-dark(#f4ede3,#17120e);--ink:light-dark(#201a15,#efe4d6);--mute:light-dark(#6b5c50,#b9a896);--sand:light-dark(#e8dccb,#2a211b);--line:light-dark(#d9ccba,#3d3128);--clay:light-dark(#b4432a,#d0603f);--earth:#201a15;--paper:#f4ede3;--serif:"Source Serif 4","Noto Serif Georgian",Georgia,serif;--sans:Inter,"Noto Sans Georgian",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}
+:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 var(--sans);overflow-x:clip}
+h1,h2,h3{font-family:var(--serif);font-weight:600;line-height:1.08;letter-spacing:-.02em;margin:0}
+h2{font-size:clamp(30px,4vw,44px);margin-bottom:16px}
+h3{font-size:20px;margin-bottom:6px}
+p{margin:0 0 12px}
+a{color:inherit}
+.band{padding-block:clamp(48px,7vw,104px);padding-left:max(5vw,16px,env(safe-area-inset-left,0px));padding-right:max(5vw,16px,env(safe-area-inset-right,0px))}
+.in{max-width:1240px;margin:0 auto}
+.lede{font-size:19px;max-width:60ch;color:var(--mute)}
+.mute{color:var(--mute)}
+.small{font-size:14px}
+nav{position:absolute;top:0;left:0;right:0;z-index:3;display:flex;justify-content:space-between;align-items:center;gap:16px;padding:20px max(5vw,16px,env(safe-area-inset-right,0px)) 0 max(5vw,16px,env(safe-area-inset-left,0px));color:var(--paper)}
+nav .links{display:flex;gap:22px;flex-wrap:wrap;font-size:15px}
+nav .links a{text-decoration:none;opacity:.9}
+nav .links a:hover{opacity:1;text-decoration:underline}
+.btn{display:inline-block;background:var(--clay);color:#fff;text-decoration:none;padding:13px 22px;border-radius:4px;border:0;font:600 16px var(--sans);cursor:pointer}
+.btn:hover{filter:brightness(1.08)}
+.btn.ghost{background:transparent;border:1px solid currentColor;color:inherit}
+.hero{position:relative;min-height:min(92svh,860px);display:flex;align-items:flex-end;color:var(--paper);background:var(--earth)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;opacity:.5}
+.hero::after{content:"";position:absolute;inset:0;background:linear-gradient(to top,rgba(32,26,21,.92),rgba(32,26,21,.15) 60%)}
+.hero .in{position:relative;z-index:2;width:100%}
+.hero h1{font-size:clamp(42px,7vw,84px);max-width:13ch}
+.hero .ka{font-family:"Noto Serif Georgian",serif;font-size:20px;margin:14px 0 18px;color:#e3d4c2}
+.hero p.sub{font-size:19px;max-width:48ch;color:#efe4d6}
+.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px}
+.ground{background:var(--sand)}
+.cap{display:grid;grid-template-columns:repeat(5,minmax(0,1fr));align-items:end;gap:12px;padding-top:12px}
+.cap .v{text-align:center}
+.cap svg{display:block;margin:0 auto}
+.cap b{display:block;font-family:var(--serif);font-size:clamp(14px,2.2vw,26px);margin-top:10px;white-space:nowrap}
+.cap span{font-size:14px;color:var(--mute);white-space:nowrap}
+.soil{height:3px;background:var(--ink);margin-top:-1px}
+.three{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(20px,3vw,40px);margin-top:28px}
+.models{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:20px;margin-top:28px}
+.models img{width:100%;aspect-ratio:3/4;object-fit:cover;border-radius:3px;display:block;background:var(--sand)}
+.code{font-size:13px;font-weight:600;color:var(--clay);margin:12px 0 2px}
+.ka2{font-family:"Noto Serif Georgian",serif;font-weight:400;font-size:15px;color:var(--mute)}
+.scroll{overflow-x:auto}
+table{border-collapse:collapse;width:100%}
+th,td{text-align:left;padding:14px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-size:14px;font-weight:600;color:var(--mute)}
+td.n,th.n{text-align:right;white-space:nowrap;font-variant-numeric:tabular-nums}
+td.p{font-family:var(--serif);font-size:22px;font-weight:600}
+.split{display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,1fr);gap:clamp(24px,4vw,64px);align-items:start}
+ul.tick{list-style:none;padding:0;margin:0}
+ul.tick li{padding-left:22px;position:relative;margin-bottom:8px}
+ul.tick li::before{content:"";position:absolute;left:0;top:.55em;width:9px;height:9px;border-radius:50%;background:var(--clay)}
+.panel{background:var(--sand);padding:clamp(20px,3vw,32px);border-radius:4px}
+.tag{background:var(--paper);color:var(--earth);border-radius:6px;padding:26px;border:1px solid #d9ccba;position:relative}
+.tag::before{content:"";position:absolute;top:18px;right:22px;width:14px;height:14px;border-radius:50%;border:2px solid #d9ccba;background:var(--sand)}
+.tag .no{font-family:var(--serif);font-size:clamp(22px,3vw,28px);margin:4px 0 14px}
+.tag dl{display:grid;grid-template-columns:auto 1fr;gap:6px 16px;margin:0;font-size:14px}
+.tag dt{color:#6b5c50}
+.tag dd{margin:0}
+.season{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));margin-top:28px;border-top:3px solid var(--ink)}
+.season div{padding:18px 18px 0 0}
+.season .w{color:var(--clay);font-weight:600;font-size:14px;margin-bottom:4px}
+.faq details{border-bottom:1px solid var(--line);padding:16px 0}
+.faq summary{cursor:pointer;font-family:var(--serif);font-size:20px;font-weight:600}
+.faq details p{margin:10px 0 0;max-width:70ch}
+form{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}
+label{display:grid;gap:6px;font-size:14px;font-weight:500}
+input,select,textarea{font:16px var(--sans);padding:12px;border:1px solid var(--line);border-radius:4px;background:var(--bg);color:var(--ink);width:100%}
+input:focus,select:focus,textarea:focus{outline:2px solid var(--clay);outline-offset:1px}
+.full{grid-column:1/-1}
+.ok{background:var(--sand);border-left:4px solid var(--clay);padding:16px 20px;border-radius:0 4px 4px 0}
+.demo{font-size:13px;color:var(--mute)}
+footer{background:var(--earth);color:#e3d4c2}
+footer .cols{display:grid;grid-template-columns:minmax(0,1.4fr) repeat(2,minmax(0,1fr));gap:32px}
+@media(max-width:900px){.models{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:720px){.three,.season{grid-template-columns:minmax(0,1fr)}.season div{padding:14px 0;border-bottom:1px solid var(--line)}nav .links a:not(.keep){display:none}form,footer .cols{grid-template-columns:minmax(0,1fr)}.cap{gap:4px}.cap span{display:none}}
+@media(max-width:600px){table{font-size:14px}th,td{padding:10px 4px}td.p{font-size:18px}.hide-s{display:none}}
+</style>
+
+<nav aria-label="Main">
+  <span id="navlogo"></span>
+  <div class="links"><a href="#models">Models</a><a href="#prices">Prices</a><a href="#passport">Passport</a><a href="#faq">FAQ</a><a class="keep" href="#quote">Request a quote</a></div>
+</nav>
+
+<header class="hero band">
+  <img src="assets/workshop-row.jpg" alt="Qvevri drying in the MITSIERI workshop in Imereti">
+  <div class="in">
+    <h1>Imeretian qvevri, made to measure</h1>
+    <p class="ka">იმერული ქვევრი, შეკვეთით და გაზომილი</p>
+    <p class="sub">Hand-built in local clay to a drawing you sign. Measured, water-tested and lab-tested, then crated, insured and delivered to your winery in Europe.</p>
+    <div class="cta"><a class="btn" href="#quote">Request a drawing and offer</a><a class="btn ghost" href="#prices">See 2027 prices</a></div>
+  </div>
+</header>
+
+<section class="band ground" aria-labelledby="capt">
+  <div class="in">
+    <h2 id="capt" style="font-size:clamp(24px,3vw,32px)"><span id="capn">Capacities</span>, drawn to scale</h2>
+    <p class="mute" style="max-width:62ch">Every standard model comes in <span id="capr"></span>. Other capacities are built to order. Heights shown in true proportion to volume.</p>
+    <div class="cap" id="cap"></div>
+    <div class="soil"></div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="why">
+  <div class="in">
+    <h2 id="why">A qvevri you can specify like any other cellar vessel</h2>
+    <p class="lede">MITSIERI is a qvevri workshop in Imereti, western Georgia. We work with professional cellars that need a known capacity, known dimensions and documents their importer and inspector can read.</p>
+    <div class="three">
+      <div><h3>Made to measure</h3><p>Capacity, height, diameter and mouth are fixed in a drawing you approve before the clay is prepared. We check them against your cellar door and pit.</p></div>
+      <div><h3>Measured and tested</h3><p>Every vessel gets a 72-hour water test and an accredited laboratory test for lead and cadmium migration. The results go into its Qvevri Passport.</p></div>
+      <div><h3>Delivered whole</h3><p>ISPM 15 crate with shock and tilt indicators, transit insurance to your door, and a clear claims procedure. We guide the burial by video call.</p></div>
+    </div>
+  </div>
+</section>
+
+<section class="band ground" id="models" aria-labelledby="mh">
+  <div class="in">
+    <h2 id="mh">Four models</h2>
+    <p class="lede">Three standard profiles and one made entirely to your drawing. All are lined with beeswax inside and left raw outside for burial.</p>
+    <div class="models" id="modelgrid"></div>
+  </div>
+</section>
+
+<section class="band" id="prices" aria-labelledby="ph">
+  <div class="in split">
+    <div>
+      <h2 id="ph">Prices 2027, delivered</h2>
+      <p class="mute">Per vessel, in euro, excluding VAT, delivered to a winery in mainland EU (DAP, Incoterms® 2020). Valid for orders confirmed until <span data-d="validUntil"></span>.</p>
+      <div class="scroll"><table><thead><tr><th>Capacity</th><th class="hide-s">Typical use</th><th class="n">Production</th><th class="n">Price</th></tr></thead><tbody id="rows"></tbody></table></div>
+      <p class="small mute" style="margin-top:12px">MIT-CL, MIT-WM and MIT-TL at these prices. MIT-CU is quoted from your drawing. Three or more vessels in one shipment, islands, the UK, Switzerland and Norway are quoted individually.</p>
+    </div>
+    <div class="panel">
+      <h3>Included</h3><ul class="tick small" id="inc"></ul>
+      <h3 style="margin-top:20px">Not included</h3><ul class="tick small" id="exc"></ul>
+      <h3 style="margin-top:20px">Payment</h3><p class="small" style="margin:0"><span data-d="deposit"></span>% when you approve the drawing. The balance before dispatch, after you see the finished, tested vessel and its passport.</p>
+    </div>
+  </div>
+</section>
+
+<section class="band ground" id="passport" aria-labelledby="pp">
+  <div class="in split">
+    <div>
+      <h2 id="pp">Every vessel has a passport</h2>
+      <p class="lede">A two-page record for one vessel. Its number is painted inside the rim and printed on the crate, so your importer and inspector can trace it back to its build.</p>
+      <ul class="tick">
+        <li>Measured capacity and dimensions, not nominal ones</li>
+        <li>Master's name, build and firing dates, photos at each stage</li>
+        <li>72-hour water test and the laboratory report number for lead and cadmium</li>
+        <li>Crate size, gross weight and indicator serial numbers</li>
+      </ul>
+    </div>
+    <div class="tag" aria-label="Example Qvevri Passport">
+      <span class="small" style="color:#6b5c50">Qvevri Passport · what it records</span>
+      <div class="no">MIT-CL-1000-27-001</div>
+      <dl>
+        <dt>Model</dt><dd>Classic qvevri, 1,000 L nominal</dd>
+        <dt>Capacity</dt><dd>Measured by metered water fill</dd>
+        <dt>Built by</dt><dd>Master's name, Imereti workshop</dd>
+        <dt>Water test</dt><dd>72 hours, level checked</dd>
+        <dt>Lab test</dt><dd>Lead and cadmium migration, report no.</dd>
+        <dt>Packing</dt><dd>ISPM 15 crate, 2 indicators</dd>
+      </dl>
+      <p class="small" style="margin:14px 0 0;color:#6b5c50">Number: model · litres · year · running number</p>
+    </div>
+  </div>
+</section>
+
+<section class="band" aria-labelledby="sh">
+  <div class="in">
+    <h2 id="sh">One season, from clay to cellar</h2>
+    <p class="lede">A qvevri is built slowly, coil by coil, and each layer must firm up before the next. Order in winter and it is in your cellar before harvest.</p>
+    <div class="season" id="season"></div>
+  </div>
+</section>
+
+<section class="band ground" id="faq" aria-labelledby="fh">
+  <div class="in split">
+    <div><h2 id="fh">Questions cellars ask</h2><p class="mute">If yours is not here, write to us at <span data-d="contact.email"></span>.</p></div>
+    <div class="faq">
+      <details open><summary>What is the difference between a qvevri and an amphora?</summary><p>A qvevri is the Georgian clay vessel, built by hand and buried in the ground for fermentation and ageing, and lined with beeswax inside. Georgian qvevri winemaking is inscribed on UNESCO's list of Intangible Cultural Heritage.</p></details>
+      <details><summary>How do you make sure it is food safe?</summary><p>Each vessel or batch is tested by an accredited laboratory for lead and cadmium migration. You receive the report with the passport, before you pay the balance.</p></details>
+      <details><summary>Do I pay customs duty in the EU?</summary><p>Under the EU–Georgia Deep and Comprehensive Free Trade Area, goods of Georgian origin enter at 0% duty with an origin statement on our invoice. Import VAT is due in your country as for any import.</p></details>
+      <details><summary>How is it delivered and unloaded?</summary><p>By road via Türkiye, usually 2 to 4 weeks, in an ISPM 15 crate. We confirm the date a week ahead. You provide a forklift or crane for unloading.</p></details>
+      <details><summary>What if it arrives damaged?</summary><p>Note any damage or triggered indicator on the delivery document, photograph it, and send us photos within 48 hours. We repair, replace or refund, and handle the insurance claim.</p></details>
+      <details><summary>Can you install it?</summary><p>We send a step-by-step installation guide and join your team by video call on the day of burial. The pit, sand and lime are prepared at your cellar.</p></details>
+    </div>
+  </div>
+</section>
+
+<section class="band" id="quote" aria-labelledby="qh">
+  <div class="in split">
+    <div>
+      <h2 id="qh">Tell us about your cellar</h2>
+      <p class="lede">We reply within two working days and send a signed drawing with a written offer within five.</p>
+      <p class="demo">Demonstration page: this form is not connected yet and sends nothing.</p>
+    </div>
+    <div>
+      <form id="qf" novalidate>
+        <label>Name<input id="f-name" required autocomplete="name"></label>
+        <label>Winery<input id="f-winery" required autocomplete="organization"></label>
+        <label>Email<input id="f-email" type="email" required autocomplete="email"></label>
+        <label>Country and postcode<input id="f-post" required></label>
+        <label>Capacity<select id="f-cap"></select></label>
+        <label>Quantity<input id="f-qty" type="number" min="1" value="1" inputmode="numeric"></label>
+        <label class="full">Cellar access and timing<textarea id="f-note" rows="4" placeholder="Door width, steps, ceiling height, unloading equipment, when you need it"></textarea></label>
+        <label class="full" style="display:flex;gap:10px;align-items:flex-start;font-weight:400"><input id="f-ok" type="checkbox" required style="width:auto;margin-top:4px">I agree that MITSIERI uses these details to answer my enquiry, as described in the privacy notice below.</label>
+        <div class="full"><button class="btn" type="submit">Request a drawing and offer</button></div>
+      </form>
+      <div id="qok" class="ok" hidden></div>
+    </div>
+  </div>
+</section>
+
+<footer class="band">
+  <div class="in cols">
+    <div><span id="footlogo"></span><p style="margin-top:16px;max-width:40ch">Qvevri workshop in <span data-d="brand.region"></span>. Made to measure for professional cellars in Europe.</p><p><span data-d="contact.email"></span> · <span data-d="contact.web"></span></p></div>
+    <div><h3 style="font-size:17px;color:#f4ede3">Documents</h3><p class="small">Catalogue 2027<br>Price list 2027<br>Installation and care guide<br>Terms of sale</p></div>
+    <div><h3 style="font-size:17px;color:#f4ede3">Privacy</h3><p class="small">We use the details you send only to answer your enquiry and handle your order. We do not sell or share them. Ask us at any time to see or delete them.</p></div>
+  </div>
+</footer>
+
+<script>
+{
+const D=window.MITSIERI,L=window.MITSIERI_LOGO;
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const lit=n=>n.toLocaleString("en-GB")+" L";
+document.getElementById("navlogo").innerHTML=L.lockup(true,40);
+document.getElementById("footlogo").innerHTML=L.lockup(true,44);
+document.querySelectorAll("[data-d]").forEach(e=>{e.textContent=e.dataset.d.split(".").reduce((o,k)=>o[k],D)});
+document.getElementById("capn").textContent=D.capCount()[0].toUpperCase()+D.capCount().slice(1)+" capacities";document.getElementById("capr").textContent=D.capRange();
+const max=Math.cbrt(D.sizes[D.sizes.length-1].l),capEl=document.getElementById("cap");capEl.style.gridTemplateColumns=`repeat(${D.sizes.length},minmax(0,1fr))`;
+const drawCap=()=>{const col=capEl.clientWidth/D.sizes.length-6,big=Math.min(200,col/.64);
+capEl.innerHTML=D.sizes.map(s=>{const k=Math.cbrt(s.l)/max,h=Math.round(big*k),w=Math.round(h*.64);
+return `<div class="v"><svg width="${w}" height="${h}" viewBox="14 4 36 57" preserveAspectRatio="none" aria-hidden="true"><path d="M26.5 4H37.5V7.5C37.5 10 49.5 14 49.5 27C49.5 41 38.5 52.5 32 61C25.5 52.5 14.5 41 14.5 27C14.5 14 26.5 10 26.5 7.5Z" fill="var(--clay)"/></svg><b>${lit(s.l)}</b><span>${D.eur(s.price)}</span></div>`}).join("")};
+const capRO=new ResizeObserver(drawCap);capRO.observe(capEl);
+document.getElementById("modelgrid").innerHTML=D.models.map(m=>`<article><img src="assets/${esc(m.img)}" alt="${esc(m.name)}" loading="lazy"><p class="code">${esc(m.code)}</p><h3>${esc(m.name)} <span class="ka2">${esc(m.ka)}</span></h3><p class="small mute">${esc(m.text)}</p></article>`).join("");
+document.getElementById("rows").innerHTML=D.sizes.map(s=>`<tr><td><b>${lit(s.l)}</b></td><td class="hide-s">${esc(s.use)}</td><td class="n">${s.weeks} weeks</td><td class="n p">${D.eur(s.price)}</td></tr>`).join("");
+document.getElementById("inc").innerHTML=D.included.map(x=>`<li>${esc(x)}</li>`).join("");
+document.getElementById("exc").innerHTML=D.excluded.map(x=>`<li>${esc(x)}</li>`).join("");
+document.getElementById("season").innerHTML=D.season.map(s=>`<div><p class="w">${esc(s.when)}</p><h3>${esc(s.what)}</h3><p class="small mute">${esc(s.text)}</p></div>`).join("");
+document.getElementById("f-cap").innerHTML=D.sizes.map(s=>`<option>${lit(s.l)}</option>`).join("")+"<option>Other, made to order</option>";
+const qf=document.getElementById("qf"),qok=document.getElementById("qok");
+qf.addEventListener("submit",e=>{e.preventDefault();
+  if(!qf.checkValidity()){qf.reportValidity();return}
+  qok.innerHTML=`<b>Thank you, ${esc(document.getElementById("f-name").value)}.</b><br>This is a demonstration page, so your enquiry has not been sent. When the site goes live, we will reply within two working days.`;
+  qf.hidden=true;qok.hidden=false;});
+}
+</script>
+</html>
